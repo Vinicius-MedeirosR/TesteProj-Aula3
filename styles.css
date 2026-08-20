@@ -1,0 +1,25 @@
+h1 {
+  color: rgb(255, 0, 0);
+}
+
+body {
+  background-color: rgb(0, 0, 0);
+}
+
+h3 {
+  color: rgb(255, 0, 0);
+}
+
+h4 {
+  color: rgb(255, 0, 0);
+}
+
+.Destaque {
+  background-color: rgba(108, 0, 0, 0.66);
+  font-weight: bold;
+}
+
+#cabecalho {
+  font-size: 24px;
+  font-weight: bold;
+}
